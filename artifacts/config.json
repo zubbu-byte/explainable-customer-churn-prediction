@@ -1,0 +1,15 @@
+{
+  "data_source": "data/raw/Telco-Customer-Churn.csv",
+  "threshold": 0.565,
+  "n_mc_samples": 100,
+  "uncertainty_quantiles": {
+    "q33": 0.061953159607946874,
+    "q66": 0.10355413034558296
+  },
+  "risk_bands": {
+    "low_max": 0.3,
+    "medium_max": 0.6
+  },
+  "epochs_trained": 150,
+  "best_val_loss": 1.9694688320159912
+}

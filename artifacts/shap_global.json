@@ -1,0 +1,182 @@
+[
+  {
+    "feature": "tenure",
+    "mean_abs_shap": 0.07624539169201557
+  },
+  {
+    "feature": "Contract_Month-to-month",
+    "mean_abs_shap": 0.04598874648245138
+  },
+  {
+    "feature": "Contract_Two year",
+    "mean_abs_shap": 0.03967924764623229
+  },
+  {
+    "feature": "InternetService_DSL",
+    "mean_abs_shap": 0.02591614334383649
+  },
+  {
+    "feature": "MonthlyCharges",
+    "mean_abs_shap": 0.02505212740359588
+  },
+  {
+    "feature": "InternetService_Fiber optic",
+    "mean_abs_shap": 0.022647782171039056
+  },
+  {
+    "feature": "TotalCharges",
+    "mean_abs_shap": 0.019861464851057786
+  },
+  {
+    "feature": "PaymentMethod_Electronic check",
+    "mean_abs_shap": 0.019005053920842122
+  },
+  {
+    "feature": "Contract_One year",
+    "mean_abs_shap": 0.018483784241782902
+  },
+  {
+    "feature": "StreamingMovies_Yes",
+    "mean_abs_shap": 0.017969356261861705
+  },
+  {
+    "feature": "PaperlessBilling_No",
+    "mean_abs_shap": 0.01618756033067514
+  },
+  {
+    "feature": "TechSupport_No",
+    "mean_abs_shap": 0.0114042934376409
+  },
+  {
+    "feature": "PaymentMethod_Mailed check",
+    "mean_abs_shap": 0.011326309917998248
+  },
+  {
+    "feature": "StreamingTV_Yes",
+    "mean_abs_shap": 0.011219669815943016
+  },
+  {
+    "feature": "Dependents_No",
+    "mean_abs_shap": 0.011043264168989844
+  },
+  {
+    "feature": "MultipleLines_No",
+    "mean_abs_shap": 0.010931132068952631
+  },
+  {
+    "feature": "TechSupport_Yes",
+    "mean_abs_shap": 0.010176370468768367
+  },
+  {
+    "feature": "PaymentMethod_Credit card (automatic)",
+    "mean_abs_shap": 0.010136649136795933
+  },
+  {
+    "feature": "PaperlessBilling_Yes",
+    "mean_abs_shap": 0.009811853026909892
+  },
+  {
+    "feature": "OnlineSecurity_No",
+    "mean_abs_shap": 0.009552608843165921
+  },
+  {
+    "feature": "OnlineSecurity_Yes",
+    "mean_abs_shap": 0.009111510484706414
+  },
+  {
+    "feature": "StreamingMovies_No",
+    "mean_abs_shap": 0.00851659892438326
+  },
+  {
+    "feature": "OnlineBackup_Yes",
+    "mean_abs_shap": 0.008456031098143687
+  },
+  {
+    "feature": "OnlineSecurity_No internet service",
+    "mean_abs_shap": 0.008453831717859617
+  },
+  {
+    "feature": "InternetService_No",
+    "mean_abs_shap": 0.00835657993711461
+  },
+  {
+    "feature": "PaymentMethod_Bank transfer (automatic)",
+    "mean_abs_shap": 0.008032761511881238
+  },
+  {
+    "feature": "SeniorCitizen",
+    "mean_abs_shap": 0.007749980216655259
+  },
+  {
+    "feature": "MultipleLines_Yes",
+    "mean_abs_shap": 0.007522567268857534
+  },
+  {
+    "feature": "OnlineBackup_No internet service",
+    "mean_abs_shap": 0.007306379077367231
+  },
+  {
+    "feature": "TechSupport_No internet service",
+    "mean_abs_shap": 0.00719753401521323
+  },
+  {
+    "feature": "gender_Male",
+    "mean_abs_shap": 0.007092459428970533
+  },
+  {
+    "feature": "OnlineBackup_No",
+    "mean_abs_shap": 0.00700013262641373
+  },
+  {
+    "feature": "DeviceProtection_No internet service",
+    "mean_abs_shap": 0.0068357048525723675
+  },
+  {
+    "feature": "Partner_No",
+    "mean_abs_shap": 0.006602269678120982
+  },
+  {
+    "feature": "Partner_Yes",
+    "mean_abs_shap": 0.00643916056997175
+  },
+  {
+    "feature": "gender_Female",
+    "mean_abs_shap": 0.006155017381694903
+  },
+  {
+    "feature": "DeviceProtection_No",
+    "mean_abs_shap": 0.005989484191762197
+  },
+  {
+    "feature": "Dependents_Yes",
+    "mean_abs_shap": 0.005849021696007739
+  },
+  {
+    "feature": "StreamingMovies_No internet service",
+    "mean_abs_shap": 0.00512352533151486
+  },
+  {
+    "feature": "MultipleLines_No phone service",
+    "mean_abs_shap": 0.0050412329954041745
+  },
+  {
+    "feature": "StreamingTV_No internet service",
+    "mean_abs_shap": 0.0046729965711070276
+  },
+  {
+    "feature": "StreamingTV_No",
+    "mean_abs_shap": 0.004495300743415524
+  },
+  {
+    "feature": "DeviceProtection_Yes",
+    "mean_abs_shap": 0.004027660409112728
+  },
+  {
+    "feature": "PhoneService_No",
+    "mean_abs_shap": 0.0030778217651568616
+  },
+  {
+    "feature": "PhoneService_Yes",
+    "mean_abs_shap": 0.0030671725807103803
+  }
+]
